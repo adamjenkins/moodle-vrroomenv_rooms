@@ -1,9 +1,13 @@
 # Changes
 
-## Unreleased
+## 0.2.1 (2026-11-29) — ALPHA
+
+Needs VR room (mod_vrroom) 0.2.1 or later (version 2026112901). VR room 0.2.0 loads these rooms but ignores their
+screens, the museum's bench and the walking clearance described below.
 
 - **Screens for your pictures**: the classroom, the meeting room and the lecture theatre each have a screen you can
   show a picture or a slide on in VR room.
+- **A bench to sit on** in the museum entrance, with room for three.
 - **No background sound.** The museum entrance and the cave no longer play a synthesised background sound: it did
   not sound like the places it was meant for.
 - **Nobody gets stuck.** In the atrium house, the theatre and the cliffside meeting room, the floor you can walk on
@@ -15,29 +19,21 @@
 - **Every place can be walked to.** In the museum entrance, the atrium, the house and the school, VR room's
   "walk to" now finds a way to every station, stair and level: the museum's pendulum, signs and bench make room,
   the narrow doors of the house and the school can be walked through, and the museum's side stairs can be climbed.
+- **Licences and credits** are unchanged, except that the museum entrance's credit now says four of the model's
+  barrier posts were removed. README.md lists every source.
 
-## 0.2.0 (2026-11-27) — ALPHA
+### Known gaps
 
-Needs VR room (mod_vrroom) 0.2.0 or later.
-
-- **Walking up and down.** Five rooms now carry a walk mesh, so visitors can walk up stairs and along floors at
-  different heights, and are stopped by walls and edges: the museum entrance, the theatre stage, the atrium house,
-  the cliffside meeting room and the cave. The museum entrance has a new staircase to its upper gallery.
-- **The museum entrance** is no longer flat grey. It has stone walls, a terrazzo floor, marble columns and an oak
-  gallery floor, and a street and forecourt round it with its name over a new entrance. Inside are English signs a
-  language teacher can use (opening times, admission prices, a floor guide, exhibit labels, visitor rules), a clock,
-  a swinging pendulum, a background sound and an opening view.
-- **The cave** no longer floats in the sky. Visitors can walk out of its mouth to the foot of the hill outside, where
-  a line of boulders and a sign mark the end of the path. It has lanterns along the path, moving bats and trees,
-  show-cave signs in English, a background sound and an opening view.
-- The museum entrance and the cave use VR room 0.2.0's room settings for an opening view, a background sound and
-  reflections. The other 18 rooms are unchanged.
-- **Licences and credits.** Every room keeps its source licence, and its credit is shown in VR room:
-  - CC0 1.0: art gallery, mountain lake, library, mini market, school building, science laboratory, space
-    station, town square.
-  - CC BY 3.0: cave, classroom, forest camp, house, kitchen, theatre stage, museum entrance hall, workshop.
-  - CC BY 4.0: cliffside meeting room, round table hall, spaceship corridor.
-  - MPL 2.0: atrium house.
-  - The museum entrance and the cave are adaptations, allowed by CC BY 3.0. Their credits now say what was added.
-    The added parts were made by script for this pack.
-  - Each walk mesh is derived from its room and carries the room's licence. README.md lists every source.
+- **The three rooms with a screen have no lectern.** In the classroom, the meeting room and the lecture theatre a
+  teacher can put a picture or slide on the screen, but there is no lectern with slide buttons and no place marked
+  for a presenter. The built-in raked lecture hall in VR room itself has both.
+- **Only the museum entrance has seats.** In the other 19 rooms visitors stand; chairs, stools and benches you can
+  see cannot be sat on.
+- **13 rooms have no declared walk floor**: the art gallery, classroom, forest camp, kitchen, mountain lake,
+  library, mini market, round table hall, science laboratory, spaceship corridor, space station, town square and
+  workshop. Each is on one level, and VR room finds its way across a flat floor without one, so walking and "walk
+  to" work there; they have no stairs or upper floors to reach.
+- **No room has a background sound.**
+- **The science laboratory is not set up for a group round an exhibit**: it has no marked standing places, no
+  seats and no screen.
+- **Moodle 5.3 only is tested.** Continuous integration runs on Moodle 5.3; Moodle 5.2 is declared but not tested.

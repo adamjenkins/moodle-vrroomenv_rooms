@@ -3,10 +3,11 @@
 All notable changes to this plugin are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased]
+## [0.2.1] - 2026-11-29
 
 ### Added
 
+- `museum-entrance`: a bench of three seats (manifest key `seats`) against the north wall.
 - Screen slots (manifest key `slots`, kind `screen`, for VR room's picture drop zones): `classroom` `front_screen` on the
   front wall above the teacher's desk (1.8 x 1.0 m), `meeting-room` `wall_screen` between the north windows
   (2.4 x 1.35 m), `lecture-theatre` `stage_screen` on the stage's back wall (3.2 x 1.8 m); each 1.5 cm proud of its
@@ -39,6 +40,9 @@ All notable changes to this plugin are documented here. The format follows
     the sign posts at least 1.5 m apart, the bench against the north wall; the upper gallery cut back 0.2 m (it is
     1 m wide); two more of the model's barrier posts removed (credit extended: four); the east station on the south
     gallery faces west, along the gallery (yaw -90, was 180).
+- `$plugin->dependencies` is now `mod_vrroom` 2026112901 (0.2.1; was 2026112700, 0.2.0): `slots`, `seats` and
+  `walkclear` are read only from that version on (mod_vrroom ba54eb2, 16de3ed, 99245b3); 0.2.0 ignores them.
+  README.md's requirement line updated to match (it still named 2026100804).
 
 ## [0.2.0] - 2026-11-27
 
