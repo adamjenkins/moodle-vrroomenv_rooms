@@ -3,6 +3,18 @@
 All notable changes to this plugin are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.2.2] - 2026-12-01
+
+### Changed
+
+- Maturity: beta (`$plugin->maturity = MATURITY_BETA`; was alpha).
+- CI (`.github/workflows/ci.yml`): the concurrency group is the commit's sha for pushes and the ref for pull
+  requests, and only pull requests cancel their older runs, so a later commit no longer cancels a release commit's run.
+
+### Added
+
+- `pix/icon.svg`: the icon shown on Site administration > Plugins.
+
 ## [0.2.1] - 2026-11-29
 
 ### Added

@@ -13,7 +13,7 @@ description: |
   The rooms come from freely licensed sources (CC0, CC BY, MPL). Each keeps
   its own licence, and its credit is shown on the activity page.
 
-  Requires VR room (mod_vrroom). Moodle 5.2 and 5.3. ALPHA.
+  Requires VR room (mod_vrroom). Moodle 5.2 and 5.3. BETA.
 labels:
   # Disclosure labels (RFC §4.7):
   #   fully-free | freemium | paid-service | external-account
