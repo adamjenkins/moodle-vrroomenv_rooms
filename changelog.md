@@ -5,6 +5,32 @@ All notable changes to this plugin are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Lecterns (manifest key `lecterns`, room nodes `lectern-prev`, `lectern-next`, `lectern-monitor`) beside the screens of
+  `classroom`, `meeting-room` and `lecture-theatre`: the room kit's lectern with a reading lamp, a laptop showing the
+  slide and slide buttons with arrows.
+- `science-lab`: a screen slot `wall_screen` on the north wall, a lectern beside it, and twelve stools in four groups
+  of three round four stations, each a seat.
+- Seats (manifest key `seats`) on the chairs already in the rooms: `classroom` (8 pupils' chairs), `library` (8 at
+  the reading table, 2 armchairs, the desk chair), `round-table-hall` (4 stools), `forest-camp` (the tree stump and 2
+  places on the fallen log).
+- `tests/manifest_test.php`: no sampler shrinks with NEAREST, NEAREST_MIPMAP_NEAREST or LINEAR_MIPMAP_NEAREST; every
+  room with a screen has a lectern whose screen, buttons and monitor exist.
+
+### Fixed
+
+- Flicker in a headset: coplanar faces of different colours that fought for the same pixels in 16 rooms (space
+  station about 830 m2 of it, town square 169, mini market 108, science lab 28, cave 18, library 18, school 12, round
+  table hall 8, spaceship corridor 7, lecture theatre 2, six more under 1 m2) are separated: a face drawn back to back
+  against another gets a single-sided copy of its material, the smaller of two faces facing the same way is lifted
+  3 mm (6 mm in the town square).
+- The palette atlases of `library`, `mini-market`, `science-lab` and `space-station` shrank with
+  NEAREST_MIPMAP_NEAREST (colour bands that move with the viewer); they use LINEAR_MIPMAP_LINEAR.
+- `museum-entrance`: 57 of 144 test walks and 5 of 30 stair tests failed. The walk floor had a seam and a 6 cm ridge
+  where a barrier post had been taken out, the arcade's pier gaps were too narrow for the path-finder (one is now
+  0.7 m) and a sliver beside the east stair read as a stair of its own. Now every walk and stair test passes.
+
 ### Removed
 
 - Moodle 5.2 support: `version.php` requires 2026100500 (Moodle 5.3.0) and `supported` is `[503, 503]`;
