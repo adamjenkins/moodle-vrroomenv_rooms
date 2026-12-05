@@ -5,6 +5,8 @@ All notable changes to this plugin are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-06
+
 ### Added
 
 - Lecterns (manifest key `lecterns`, room nodes `lectern-prev`, `lectern-next`, `lectern-monitor`) beside the screens of
