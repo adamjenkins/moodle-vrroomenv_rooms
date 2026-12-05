@@ -163,6 +163,41 @@ final class manifest_test extends \advanced_testcase {
     }
 
     /**
+     * The JSON chunk of a binary glTF file.
+     *
+     * @param string $file path of a .glb file
+     * @return array the decoded glTF JSON
+     */
+    private function glb_json(string $file): array {
+        $bytes = file_get_contents($file);
+        $this->assertNotFalse($bytes, "{$file} cannot be read.");
+        $this->assertSame('glTF', substr($bytes, 0, 4), "{$file} is not a binary glTF file.");
+        $length = unpack('V', substr($bytes, 12, 4))[1];
+        $json = json_decode(substr($bytes, 20, $length), true);
+        $this->assertIsArray($json, "{$file} has no JSON chunk.");
+        return $json;
+    }
+
+    /**
+     * No room texture is shrunk with nearest-texel or nearest-mipmap sampling.
+     *
+     * NEAREST_MIPMAP_NEAREST (9984) on a palette atlas switches mip level in hard steps, so a floor or wall changes
+     * colour in bands that move with the viewer: a flicker in a headset (dev-docs FLICKER-2026-11-23.md).
+     */
+    public function test_samplers_filter_smoothly(): void {
+        $dir = $this->pack_dir();
+        // NEAREST, NEAREST_MIPMAP_NEAREST and LINEAR_MIPMAP_NEAREST.
+        $popping = [9728, 9984, 9985];
+        foreach ($this->rooms() as $id => $room) {
+            $gltf = $this->glb_json($dir . '/' . $room['file']);
+            foreach ($gltf['samplers'] ?? [] as $n => $sampler) {
+                $min = $sampler['minFilter'] ?? null;
+                $this->assertNotContains($min, $popping, "Room {$id}: sampler {$n} has minFilter {$min}.");
+            }
+        }
+    }
+
+    /**
      * Small rooms have 2 to 20 station places and smaller station areas; the kitchen and workshop are small.
      */
     public function test_small_rooms(): void {
