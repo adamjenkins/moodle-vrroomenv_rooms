@@ -198,6 +198,36 @@ final class manifest_test extends \advanced_testcase {
     }
 
     /**
+     * Every room with a screen has a lectern, and each lectern's screen, buttons and monitor exist.
+     *
+     * The screen is one of the room's screen slots; next, prev and monitor name nodes of the room's model (VR room
+     * finds them by name: a missing node leaves the lectern without its buttons or its laptop's slide).
+     */
+    public function test_lecterns_name_their_parts(): void {
+        $dir = $this->pack_dir();
+        foreach ($this->rooms() as $id => $room) {
+            $screens = [];
+            foreach ($room['slots'] ?? [] as $slot) {
+                if (($slot['kind'] ?? '') === 'screen') {
+                    $screens[] = $slot['name'];
+                }
+            }
+            if (!$screens) {
+                continue;
+            }
+            $this->assertNotEmpty($room['lecterns'] ?? [], "Room {$id} has a screen but no lectern.");
+            $nodes = array_column($this->glb_json($dir . '/' . $room['file'])['nodes'] ?? [], 'name');
+            foreach ($room['lecterns'] as $lectern) {
+                $this->assertContains($lectern['screen'], $screens, "Room {$id}: lectern {$lectern['name']}'s screen.");
+                foreach (['next', 'prev', 'monitor'] as $part) {
+                    $this->assertArrayHasKey($part, $lectern, "Room {$id}: lectern {$lectern['name']} has no {$part}.");
+                    $this->assertContains($lectern[$part], $nodes, "Room {$id}: no node {$lectern[$part]} in the model.");
+                }
+            }
+        }
+    }
+
+    /**
      * Small rooms have 2 to 20 station places and smaller station areas; the kitchen and workshop are small.
      */
     public function test_small_rooms(): void {
