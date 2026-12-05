@@ -284,7 +284,7 @@
         {"name": "stage_steps", "foot": [2.29, -0.76, 4.23], "head": [3.188, 0.0, 3.556], "width": 1.0, "nodes": ["stage-steps"]}
       ],
       "seats": [
-        {"name": "front_1", "position": [1.125, -0.462, -4.759], "yaw": 90, "approach": [1.8, -0.71, -4.759]},
+        {"name": "front_1", "position": [1.125, -0.462, -4.759], "yaw": 90, "approach": [1.75, -0.71, -4.41]},
         {"name": "front_2", "position": [1.125, -0.462, -4.322], "yaw": 90, "approach": [1.8, -0.71, -4.322]},
         {"name": "front_3", "position": [1.125, -0.462, -3.885], "yaw": 90, "approach": [1.8, -0.71, -3.885]},
         {"name": "front_4", "position": [1.125, -0.462, -2.689], "yaw": 90, "approach": [1.8, -0.71, -2.689]},
@@ -302,7 +302,7 @@
         {"name": "front_16", "position": [1.125, -0.462, 2.555], "yaw": 90, "approach": [1.8, -0.71, 2.555]},
         {"name": "front_17", "position": [1.125, -0.462, 3.866], "yaw": 90, "approach": [1.8, -0.71, 3.866]},
         {"name": "front_18", "position": [1.125, -0.462, 4.303], "yaw": 90, "approach": [1.8, -0.71, 4.303]},
-        {"name": "front_19", "position": [1.125, -0.462, 4.74], "yaw": 90, "approach": [1.8, -0.71, 4.74]}
+        {"name": "front_19", "position": [1.125, -0.462, 4.74], "yaw": 90, "approach": [1.75, -0.71, 4.41]}
       ]
     },
     "library": {
