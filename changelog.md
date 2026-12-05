@@ -28,6 +28,8 @@ All notable changes to this plugin are documented here. The format follows
 
 ### Fixed
 
+- The workshop's and the science laboratory's preview pictures show the rooms as they are: the workshop's from its
+  start point as moved on 2026-11-26, the laboratory's with its stools and lectern.
 - `thirdpartylibs.xml`: the credit lines of `classroom`, `meeting-room`, `science-lab` and `lecture-theatre` match the
   rooms' own (they lacked the lectern, the stools and the steps).
 - Flicker in a headset: coplanar faces of different colours that fought for the same pixels in 16 rooms (space
