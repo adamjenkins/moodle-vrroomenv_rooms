@@ -134,11 +134,11 @@
         {"name": "pupil_1", "position": [-3.825, 0.5, -0.9], "yaw": 90, "approach": [-3.825, 0.0, -1.5]},
         {"name": "pupil_2", "position": [-3.825, 0.46, 0.7], "yaw": 90, "approach": [-3.825, 0.0, 0.1]},
         {"name": "pupil_3", "position": [-1.875, 0.45, -0.9], "yaw": 90, "approach": [-1.875, 0.0, -1.5]},
-        {"name": "pupil_4", "position": [-1.875, 0.43, 0.7], "yaw": 90, "approach": [-1.875, 0.0, 0.1]},
-        {"name": "pupil_5", "position": [0.075, 0.43, 0.725], "yaw": 90, "approach": [0.075, 0.0, 0.125]},
+        {"name": "pupil_4", "position": [-1.875, 0.43, 0.7], "yaw": 90, "approach": [-1.975, 0, 1.275]},
+        {"name": "pupil_5", "position": [0.075, 0.43, 0.725], "yaw": 90, "approach": [0.025, 0, 1.275]},
         {"name": "pupil_6", "position": [0.1, 0.44, -0.9], "yaw": 90, "approach": [0.1, 0.0, -1.5]},
         {"name": "pupil_7", "position": [2.05, 0.5, -0.9], "yaw": 90, "approach": [2.05, 0.0, -1.5]},
-        {"name": "pupil_8", "position": [2.05, 0.43, 0.725], "yaw": 90, "approach": [2.05, 0.0, 0.125]}
+        {"name": "pupil_8", "position": [2.05, 0.43, 0.725], "yaw": 90, "approach": [2.025, 0, 1.275]}
       ]
     },
     "forest-camp": {
@@ -313,8 +313,7 @@
       "stats": {"triangles": 27658, "vertices": 43659, "textures": 1},
       "seats": [
         {"name": "armchair_1", "position": [-5.2, 0.48, 5.12], "yaw": 180, "approach": [-5.98, 0.0, 5.12]},
-        {"name": "armchair_2", "position": [-3.8, 0.48, 5.12], "yaw": 180, "approach": [-3.1, 0.0, 5.12]},
-        {"name": "desk_1", "position": [4.4, 0.49, 5.45], "yaw": 180, "approach": [3.62, 0.0, 5.45]},
+        {"name": "armchair_2", "position": [-3.8, 0.48, 5.12], "yaw": 180, "approach": [-3.475, 0, 4.525]},
         {"name": "reading_1", "position": [0.475, 0.5, -1.35], "yaw": 0, "approach": [0.475, 0.0, -1.95]},
         {"name": "reading_2", "position": [1.325, 0.5, -1.35], "yaw": 0, "approach": [1.925, 0.0, -1.35]},
         {"name": "reading_3", "position": [-1.3, 0.5, -1.325], "yaw": 0, "approach": [-1.9, 0.0, -1.325]},
@@ -510,7 +509,7 @@
       "credit": "Lab Assets by MilkAndBanana (CC0); Building Kit by Kenney (www.kenney.nl), CC0 (credit optional). Assembled into a room for VR room; a lectern with slide buttons and twelve stools in four groups added (VR room's own room kit).",
       "source": "https://opengameart.org/content/lab-assets",
       "start": {"position": [0, 0, 4.6], "yaw": 0},
-      "bounds": {"min": [-6.6, 0, -5.95], "max": [6.6, 0.5, 5.6]},
+      "bounds": {"min": [-6.6, 0, -5.95], "max": [6.6, 2.4, 5.6]},
       "anchors": [
         {"position": [0, 0, 0.75], "yaw": 0},
         {"position": [-5.6, 0, 0], "yaw": 90},

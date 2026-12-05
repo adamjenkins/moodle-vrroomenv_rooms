@@ -13,7 +13,7 @@ All notable changes to this plugin are documented here. The format follows
 - `science-lab`: a screen slot `wall_screen` on the north wall, a lectern beside it, and twelve stools in four groups
   of three round four stations, each a seat.
 - Seats (manifest key `seats`) on the chairs already in the rooms: `classroom` (8 pupils' chairs), `library` (8 at
-  the reading table, 2 armchairs, the desk chair), `round-table-hall` (4 stools), `forest-camp` (the tree stump and 2
+  the reading table, 2 armchairs), `round-table-hall` (4 stools), `forest-camp` (the tree stump and 2
   places on the fallen log).
 - `tests/manifest_test.php`: no sampler shrinks with NEAREST, NEAREST_MIPMAP_NEAREST or LINEAR_MIPMAP_NEAREST; every
   room with a screen has a lectern whose screen, buttons and monitor exist.
