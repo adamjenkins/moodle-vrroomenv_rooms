@@ -151,7 +151,7 @@
       "credit": "Low Poly Forest Scene by nurbix_studioz [CC-BY] (https://creativecommons.org/licenses/by/3.0/) via Poly Pizza (https://poly.pizza/m/2ZRBoN2Fyb). Changed: scaled x3, trees copied along the edges.",
       "source": "https://poly.pizza/m/2ZRBoN2Fyb",
       "start": {"position": [14.2, 0, 6.4], "yaw": 55},
-      "bounds": {"min": [4.9, 0, -16.1], "max": [17.0, 0, 7.2]},
+      "bounds": {"min": [4.9, 0, -16.1], "max": [17.0, 0.5, 7.2]},
       "anchors": [
         {"position": [11.051, 0, 6.59], "yaw": 135},
         {"position": [6.051, 0, 6.09], "yaw": 165},
@@ -443,7 +443,7 @@
       "credit": "\"Round Table Room / empty / Mozilla Hubs\", \"Door\", \"Round Table\", \"Roman Stool\", \"Banner\", \"Fountain\", \"Banner Torn\", \"Torch\" by plasmaernst (sketchfab.com/plasmaernst), CC BY 4.0; Hubs scene by Hubs Team; modified: helpers removed, textures recompressed",
       "source": "https://github.com/Hubs-Foundation/hubs-blender-files",
       "start": {"position": [-2.1, 0, 8.6], "yaw": 0},
-      "bounds": {"min": [-7.9, 0, -8.3], "max": [7.1, 0, 9.7]},
+      "bounds": {"min": [-7.9, 0, -8.3], "max": [7.1, 0.5, 9.7]},
       "anchors": [
         {"position": [-4.604, 0, 5.563], "yaw": 135},
         {"position": [-7.604, 0, -0.437], "yaw": 90},
@@ -510,7 +510,7 @@
       "credit": "Lab Assets by MilkAndBanana (CC0); Building Kit by Kenney (www.kenney.nl), CC0 (credit optional). Assembled into a room for VR room; a lectern with slide buttons and twelve stools in four groups added (VR room's own room kit).",
       "source": "https://opengameart.org/content/lab-assets",
       "start": {"position": [0, 0, 4.6], "yaw": 0},
-      "bounds": {"min": [-6.6, 0, -5.6], "max": [6.6, 0, 5.6]},
+      "bounds": {"min": [-6.6, 0, -5.95], "max": [6.6, 0.5, 5.6]},
       "anchors": [
         {"position": [0, 0, 0.75], "yaw": 0},
         {"position": [-5.6, 0, 0], "yaw": 90},
