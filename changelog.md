@@ -3,6 +3,13 @@
 All notable changes to this plugin are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Removed
+
+- Moodle 5.2 support: `version.php` requires 2026100500 (Moodle 5.3.0) and `supported` is `[503, 503]`;
+  `composer.json` requires `moodle/moodle` `>=5.3 <5.4`; README and the camp listing say Moodle 5.3.
+
 ## [0.2.2] - 2026-12-01
 
 ### Changed

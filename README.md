@@ -13,7 +13,7 @@ This pack is not published on the Moodle Plugins directory.
 
 ## Requirements
 
-- Moodle 5.2 or 5.3 (`$plugin->supported = [502, 503]`). Continuous integration currently tests Moodle 5.3 only.
+- Moodle 5.3 (`$plugin->supported = [503, 503]`). Moodle 5.2 is not supported.
 - `mod_vrroom` 0.2.1 (version 2026112901) or later: the rooms' screens, seats and walking clearance need it
   (`$plugin->dependencies` in `version.php`).
 - A browser with WebGL to see the rooms in 3D. The list view of an activity does not need them.

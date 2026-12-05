@@ -3,7 +3,7 @@
     "description": "Twenty ready-made 3D rooms for the VR room activity, from freely licensed sources, each with its credit",
     "type": "moodle-vrroomenv",
     "require": {
-        "moodle/moodle": ">=5.2 <5.4",
+        "moodle/moodle": ">=5.3 <5.4",
         "moodle/composer-installer": "^1.0",
         "adamjenkins/moodle-mod_vrroom": "^0.2"
     },

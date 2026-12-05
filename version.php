@@ -28,8 +28,8 @@ $plugin->component = 'vrroomenv_rooms';
 $plugin->version = 2026120100;
 $plugin->release = '0.2.2';
 $plugin->maturity = MATURITY_BETA;
-// Moodle 5.2.0 (the v5.2.0 tag's public/version.php: 2026042000.00).
-$plugin->requires = 2026042000;
-$plugin->supported = [502, 503];
+// Moodle 5.3.0 (the v5.3.0 tag's public/version.php: 2026100500.00). Moodle 5.2 is not supported (owner, 2026-12-05).
+$plugin->requires = 2026100500;
+$plugin->supported = [503, 503];
 // Screen slots, seats and walkclear (the path-finder's clearance) need mod_vrroom 0.2.1.
 $plugin->dependencies = ['mod_vrroom' => 2026112901];
