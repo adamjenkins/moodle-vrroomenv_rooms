@@ -15,11 +15,17 @@ All notable changes to this plugin are documented here. The format follows
 - Seats (manifest key `seats`) on the chairs already in the rooms: `classroom` (8 pupils' chairs), `library` (8 at
   the reading table, 2 armchairs), `round-table-hall` (4 stools), `forest-camp` (the tree stump and 2
   places on the fallen log).
+- `lecture-theatre`: steps down from the stage's south corner to the floor in front of the first row (manifest key
+  `stairs`, node `stage-steps`; the yellow bumper cut back where they meet the stage, its ends rounded off), a walk
+  floor from the stage down the steps along the front row (bounds down to the audience floor), and the front row's 19
+  chairs as seats facing the stage.
 - `tests/manifest_test.php`: no sampler shrinks with NEAREST, NEAREST_MIPMAP_NEAREST or LINEAR_MIPMAP_NEAREST; every
   room with a screen has a lectern whose screen, buttons and monitor exist.
 
 ### Fixed
 
+- `thirdpartylibs.xml`: the credit lines of `classroom`, `meeting-room`, `science-lab` and `lecture-theatre` match the
+  rooms' own (they lacked the lectern, the stools and the steps).
 - Flicker in a headset: coplanar faces of different colours that fought for the same pixels in 16 rooms (space
   station about 830 m2 of it, town square 169, mini market 108, science lab 28, cave 18, library 18, school 12, round
   table hall 8, spaceship corridor 7, lecture theatre 2, six more under 1 m2) are separated: a face drawn back to back

@@ -42,7 +42,7 @@
   <library>
     <location>rooms/classroom</location>
     <name>classroom</name>
-    <description>3D room "Classroom" (classroom) for VR room. Credit: classroom by Jonathan Granskog [CC-BY] (https://creativecommons.org/licenses/by/3.0/) via Poly Pizza (https://poly.pizza/m/2BTjD6QAdt); scaled, room enlarged and furniture rearranged, two desks duplicated, projector and one window removed</description>
+    <description>3D room "Classroom" (classroom) for VR room. Credit: classroom by Jonathan Granskog [CC-BY] (https://creativecommons.org/licenses/by/3.0/) via Poly Pizza (https://poly.pizza/m/2BTjD6QAdt); scaled, room enlarged and furniture rearranged, two desks duplicated, projector and one window removed; a lectern with slide buttons added (VR room's own room kit)</description>
     <version>Poly Pizza model 2BTjD6QAdt, downloaded 2026-10-08 (obj2gltf export)</version>
     <license>CC-BY</license>
     <licenseversion>3.0</licenseversion>
@@ -102,7 +102,7 @@
   <library>
     <location>rooms/lecture-theatre</location>
     <name>Theatre V0.1</name>
-    <description>3D room "Theatre stage" (lecture-theatre) for VR room. Credit: Theatre V0.1 by Cormac White [CC-BY] (https://creativecommons.org/licenses/by/3.0/) via Poly Pizza (https://poly.pizza/m/8jExwEzwPAe); scaled, side curtains moved, wall lettering removed</description>
+    <description>3D room "Theatre stage" (lecture-theatre) for VR room. Credit: Theatre V0.1 by Cormac White [CC-BY] (https://creativecommons.org/licenses/by/3.0/) via Poly Pizza (https://poly.pizza/m/8jExwEzwPAe); scaled, side curtains moved, wall lettering removed; a lectern with slide buttons and steps down from the stage to the front row added, the edge's bumper cut back where the steps meet it (VR room's own room kit)</description>
     <version>Poly Pizza model 8jExwEzwPAe, downloaded 2026-10-08 (obj2gltf export)</version>
     <license>CC-BY</license>
     <licenseversion>3.0</licenseversion>
@@ -126,7 +126,7 @@
   <library>
     <location>rooms/meeting-room</location>
     <name>Cliffside Meeting Room</name>
-    <description>3D room "Cliffside meeting room" (meeting-room) for VR room. Credit: "Meeting Space - Hubs Original", "Cliff Vista - Hubs Original" and "Light Fixture - Ceiling Recessed" by mozillareality (sketchfab.com/mozillareality), CC BY 4.0; scene "Cliffside Meeting Room" by Hubs Team; modified: helpers removed, textures recompressed</description>
+    <description>3D room "Cliffside meeting room" (meeting-room) for VR room. Credit: "Meeting Space - Hubs Original", "Cliff Vista - Hubs Original" and "Light Fixture - Ceiling Recessed" by mozillareality (sketchfab.com/mozillareality), CC BY 4.0; scene "Cliffside Meeting Room" by Hubs Team; modified: helpers removed, textures recompressed; a lectern with slide buttons added (VR room's own room kit)</description>
     <version>Hubs scene vhbm7xk (Spoke export 1.0.0.20201019174350)</version>
     <license>CC-BY</license>
     <licenseversion>4.0</licenseversion>
@@ -186,7 +186,7 @@
   <library>
     <location>rooms/science-lab</location>
     <name>Science laboratory (assembled from Lab Assets and Building Kit)</name>
-    <description>3D room "Science laboratory" (science-lab) for VR room. Credit: Lab Assets by MilkAndBanana (CC0); Building Kit by Kenney (www.kenney.nl), CC0 (credit optional). Assembled into a room for VR room.</description>
+    <description>3D room "Science laboratory" (science-lab) for VR room. Credit: Lab Assets by MilkAndBanana (CC0); Building Kit by Kenney (www.kenney.nl), CC0 (credit optional). Assembled into a room for VR room; a lectern with slide buttons and twelve stools in four groups added (VR room's own room kit).</description>
     <version>Lab Assets (2022-01-31); Building Kit 1.0 (2025-03-29)</version>
     <license>CC0</license>
     <licenseversion>1.0</licenseversion>

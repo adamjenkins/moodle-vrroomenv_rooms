@@ -256,12 +256,12 @@
       "category": "learning",
       "file": "rooms/lecture-theatre/room.glb",
       "preview": "rooms/lecture-theatre/preview.jpg",
-      "bytes": 2045608,
+      "bytes": 2064196,
       "licence": "CC-BY-3.0",
-      "credit": "Theatre V0.1 by Cormac White [CC-BY] (https://creativecommons.org/licenses/by/3.0/) via Poly Pizza (https://poly.pizza/m/8jExwEzwPAe); scaled, side curtains moved, wall lettering removed; a lectern with slide buttons added (VR room's own room kit)",
+      "credit": "Theatre V0.1 by Cormac White [CC-BY] (https://creativecommons.org/licenses/by/3.0/) via Poly Pizza (https://poly.pizza/m/8jExwEzwPAe); scaled, side curtains moved, wall lettering removed; a lectern with slide buttons and steps down from the stage to the front row added, the edge's bumper cut back where the steps meet it (VR room's own room kit)",
       "source": "https://poly.pizza/m/8jExwEzwPAe",
       "start": {"position": [8.5, 0, -1.5], "yaw": 103.0},
-      "bounds": {"min": [3.3, 0, -4.0], "max": [9.5, 4.0, 3.5]},
+      "bounds": {"min": [0.9, -0.8, -5.0], "max": [9.5, 4.0, 5.0]},
       "anchors": [
         {"position": [5.6, 0, -3.32], "yaw": -90.0},
         {"position": [5.6, 0, -0.31], "yaw": -90.0},
@@ -272,13 +272,37 @@
       ],
       "walk": "walk.glb",
       "lightmap": false,
-      "stats": {"triangles": 35350, "vertices": 68542, "textures": 0},
+      "stats": {"triangles": 35858, "vertices": 68960, "textures": 0},
       "slots": [
         {"name": "stage_screen", "kind": "screen", "position": [9.385, 2.6, -0.75], "yaw": -90, "size": [3.2, 1.8]}
       ],
       "walkclear": 0.3,
       "lecterns": [
         {"name": "main", "screen": "stage_screen", "position": [8.0, -0.01, 1.95], "yaw": 90, "next": "lectern-next", "prev": "lectern-prev", "monitor": "lectern-monitor", "arrows": true}
+      ],
+      "stairs": [
+        {"name": "stage_steps", "foot": [2.29, -0.76, 4.23], "head": [3.188, 0.0, 3.556], "width": 1.0, "nodes": ["stage-steps"]}
+      ],
+      "seats": [
+        {"name": "front_1", "position": [1.125, -0.462, -4.759], "yaw": 90, "approach": [1.8, -0.71, -4.759]},
+        {"name": "front_2", "position": [1.125, -0.462, -4.322], "yaw": 90, "approach": [1.8, -0.71, -4.322]},
+        {"name": "front_3", "position": [1.125, -0.462, -3.885], "yaw": 90, "approach": [1.8, -0.71, -3.885]},
+        {"name": "front_4", "position": [1.125, -0.462, -2.689], "yaw": 90, "approach": [1.8, -0.71, -2.689]},
+        {"name": "front_5", "position": [1.125, -0.462, -2.252], "yaw": 90, "approach": [1.8, -0.71, -2.252]},
+        {"name": "front_6", "position": [1.125, -0.462, -1.815], "yaw": 90, "approach": [1.8, -0.71, -1.815]},
+        {"name": "front_7", "position": [1.125, -0.462, -1.378], "yaw": 90, "approach": [1.8, -0.71, -1.378]},
+        {"name": "front_8", "position": [1.125, -0.462, -0.941], "yaw": 90, "approach": [1.8, -0.71, -0.941]},
+        {"name": "front_9", "position": [1.125, -0.462, -0.504], "yaw": 90, "approach": [1.8, -0.71, -0.504]},
+        {"name": "front_10", "position": [1.125, -0.462, -0.067], "yaw": 90, "approach": [1.8, -0.71, -0.067]},
+        {"name": "front_11", "position": [1.125, -0.462, 0.37], "yaw": 90, "approach": [1.8, -0.71, 0.37]},
+        {"name": "front_12", "position": [1.125, -0.462, 0.807], "yaw": 90, "approach": [1.8, -0.71, 0.807]},
+        {"name": "front_13", "position": [1.125, -0.462, 1.244], "yaw": 90, "approach": [1.8, -0.71, 1.244]},
+        {"name": "front_14", "position": [1.125, -0.462, 1.681], "yaw": 90, "approach": [1.8, -0.71, 1.681]},
+        {"name": "front_15", "position": [1.125, -0.462, 2.118], "yaw": 90, "approach": [1.8, -0.71, 2.118]},
+        {"name": "front_16", "position": [1.125, -0.462, 2.555], "yaw": 90, "approach": [1.8, -0.71, 2.555]},
+        {"name": "front_17", "position": [1.125, -0.462, 3.866], "yaw": 90, "approach": [1.8, -0.71, 3.866]},
+        {"name": "front_18", "position": [1.125, -0.462, 4.303], "yaw": 90, "approach": [1.8, -0.71, 4.303]},
+        {"name": "front_19", "position": [1.125, -0.462, 4.74], "yaw": 90, "approach": [1.8, -0.71, 4.74]}
       ]
     },
     "library": {
