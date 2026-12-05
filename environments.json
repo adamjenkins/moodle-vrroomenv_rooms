@@ -73,7 +73,7 @@
       "preview": "rooms/cave/preview.jpg",
       "bytes": 1021216,
       "licence": "CC-BY-3.0",
-      "credit": "\"Cave\" scene by Brandon Jones; \"Mushroom\" and \"Bat\" by Poly by Google; \"Crystal Cluster\" by Lee Mason; \"Tree-2\" by Trackball; CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), from github.com/immersive-web/webxr-samples. Changed: floor levelled, cave widened. Walk mesh, boundary, lanterns, signs and setting added.",
+      "credit": "\"Cave\" scene by Brandon Jones; \"Mushroom\" and \"Bat\" by Poly by Google; \"Crystal Cluster\" by Lee Mason; \"Tree-2\" by Trackball; CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), from github.com/immersive-web/webxr-samples. Changed: floor levelled, cave widened. Walk mesh, boundary, lanterns, signs and setting added; sound: \"Loopable Dungeon Ambience\" by JaggedStone (CC0, opengameart.org/content/loopable-dungeon-ambience)",
       "source": "https://github.com/immersive-web/webxr-samples/tree/main/media/gltf/cave",
       "start": {"position": [0.7, 0, 6.5], "yaw": 0},
       "bounds": {"min": [-4.4, 0.0, -17.8], "max": [9.8, 0.55, 11.6]},
@@ -98,7 +98,8 @@
       ],
       "env": {"sky": "#9cc3e6", "ground": "#a08c70", "horizon": "#c8dced", "sun": {"color": "#fff1d6", "direction": [0.248, 0.744, -0.62]}},
       "stats": {"triangles": 16004, "vertices": 22063, "textures": 5},
-      "walkclear": 0.3
+      "walkclear": 0.3,
+      "ambient": {"src": "ambient.ogg", "gain": 0.08}
     },
     "classroom": {
       "name": "room_classroom",
@@ -148,7 +149,7 @@
       "preview": "rooms/forest-camp/preview.jpg",
       "bytes": 1948484,
       "licence": "CC-BY-3.0",
-      "credit": "Low Poly Forest Scene by nurbix_studioz [CC-BY] (https://creativecommons.org/licenses/by/3.0/) via Poly Pizza (https://poly.pizza/m/2ZRBoN2Fyb). Changed: scaled x3, trees copied along the edges.",
+      "credit": "Low Poly Forest Scene by nurbix_studioz [CC-BY] (https://creativecommons.org/licenses/by/3.0/) via Poly Pizza (https://poly.pizza/m/2ZRBoN2Fyb). Changed: scaled x3, trees copied along the edges; sound: \"Forest Ambience\" by TinyWorlds (CC0, opengameart.org/content/forest-ambience)",
       "source": "https://poly.pizza/m/2ZRBoN2Fyb",
       "start": {"position": [14.2, 0, 6.4], "yaw": 55},
       "bounds": {"min": [4.9, 0, -16.1], "max": [17.0, 0.5, 7.2]},
@@ -174,7 +175,8 @@
         {"name": "log_1", "position": [10.1, 0.56, 3.0], "yaw": 90, "approach": [10.1, 0.0, 2.3]},
         {"name": "log_2", "position": [10.05, 0.53, 4.1], "yaw": 90, "approach": [9.45, 0.0, 4.1]},
         {"name": "stump", "position": [12.275, 0.41, 2.125], "yaw": -166, "approach": [12.857, 0.0, 1.981]}
-      ]
+      ],
+      "ambient": {"src": "ambient.ogg", "gain": 0.08}
     },
     "house": {
       "name": "room_house",
@@ -228,7 +230,7 @@
       "preview": "rooms/lake/preview.jpg",
       "bytes": 1024852,
       "licence": "CC0-1.0",
-      "credit": "\"Surrounded Lake\" by Hubs Team (Mozilla Hubs), from github.com/Hubs-Foundation/hubs-blender-files, CC0 1.0; navmesh, collision mesh and spawn points removed, textures recompressed",
+      "credit": "\"Surrounded Lake\" by Hubs Team (Mozilla Hubs), from github.com/Hubs-Foundation/hubs-blender-files, CC0 1.0; navmesh, collision mesh and spawn points removed, textures recompressed; sound: \"Sea and river wave sounds\" by RandomMind (CC0, opengameart.org/node/92680), trimmed to a loop",
       "source": "https://github.com/Hubs-Foundation/hubs-blender-files",
       "start": {"position": [0.0, 0, 6.0], "yaw": 0.0},
       "bounds": {"min": [-14.0, 0, -30.0], "max": [14.0, 0, 12.0]},
@@ -249,7 +251,8 @@
       "exit": {"position": [0.0, 0, -27.0], "yaw": 0.0},
       "sky": "#9cc9ef",
       "lightmap": false,
-      "stats": {"triangles": 30654, "vertices": 15900, "textures": 5}
+      "stats": {"triangles": 30654, "vertices": 15900, "textures": 5},
+      "ambient": {"src": "ambient.ogg", "gain": 0.08}
     },
     "lecture-theatre": {
       "name": "room_lecture_theatre",
@@ -393,7 +396,7 @@
       "preview": "rooms/mini-market/preview.jpg",
       "bytes": 1184340,
       "licence": "CC0-1.0",
-      "credit": "Mini Market by Kenney (www.kenney.nl), with Fleur Keijsers and Guus Vermeulen, CC0 1.0 (credit optional). Assembled into a room for VR room.",
+      "credit": "Mini Market by Kenney (www.kenney.nl), with Fleur Keijsers and Guus Vermeulen, CC0 1.0 (credit optional). Assembled into a room for VR room; sound: \"The Shop\" free samples (drinks fridge) by LEGIT Audio (CC0, opengameart.org/node/119234), trimmed to a loop",
       "source": "https://kenney.nl/assets/mini-market",
       "start": {"position": [-1.3, 0, 7.6], "yaw": 0},
       "bounds": {"min": [-9.8, 0, -8.5], "max": [9.8, 0, 8.7]},
@@ -411,7 +414,8 @@
       "exit": {"position": [-1.3, 0, 8.6], "yaw": 180},
       "sky": "#bfe0f2",
       "lightmap": false,
-      "stats": {"triangles": 19764, "vertices": 29412, "textures": 1}
+      "stats": {"triangles": 19764, "vertices": 29412, "textures": 1},
+      "ambient": {"src": "ambient.ogg", "gain": 0.08}
     },
     "museum-entrance": {
       "name": "room_museum_entrance",
@@ -582,7 +586,7 @@
       "preview": "rooms/space-hallway/preview.jpg",
       "bytes": 2387700,
       "licence": "CC-BY-4.0",
-      "credit": "\"Space Ship Hallway\" by yeeyeeman (sketchfab.com/3d-models/space-ship-hallway-e97dce00ae5549a8a3795e06bc2cfc96), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), via the three.js examples (github.com/mrdoob/three.js, examples/models/gltf/space_ship_hallway.glb); scaled and centred",
+      "credit": "\"Space Ship Hallway\" by yeeyeeman (sketchfab.com/3d-models/space-ship-hallway-e97dce00ae5549a8a3795e06bc2cfc96), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), via the three.js examples (github.com/mrdoob/three.js, examples/models/gltf/space_ship_hallway.glb); scaled and centred; sound: \"Rocket Engine\" by theMinesAreShakin (CC0, opengameart.org/content/rocket-engine), filtered to a low hum",
       "source": "https://sketchfab.com/3d-models/space-ship-hallway-e97dce00ae5549a8a3795e06bc2cfc96",
       "start": {"position": [0, 0, 5.0], "yaw": 0},
       "bounds": {"min": [-1.36, 0, -5.99], "max": [1.33, 0, 6.0]},
@@ -596,7 +600,8 @@
       "exit": {"position": [0, 0, 5.95], "yaw": 180},
       "sky": "#0b0e14",
       "lightmap": false,
-      "stats": {"triangles": 53400, "vertices": 72526, "textures": 0}
+      "stats": {"triangles": 53400, "vertices": 72526, "textures": 0},
+      "ambient": {"src": "ambient.ogg", "gain": 0.08}
     },
     "space-station": {
       "name": "room_space_station",
@@ -605,7 +610,7 @@
       "preview": "rooms/space-station/preview.jpg",
       "bytes": 2201080,
       "licence": "CC0-1.0",
-      "credit": "Modular Space Kit and Space Station Kit by Kenney (www.kenney.nl), CC0 1.0 (credit optional). Assembled into a station.",
+      "credit": "Modular Space Kit and Space Station Kit by Kenney (www.kenney.nl), CC0 1.0 (credit optional). Assembled into a station; sound: \"Rocket Engine\" by theMinesAreShakin (CC0, opengameart.org/content/rocket-engine), filtered to a low hum",
       "source": "https://kenney.nl/assets/modular-space-kit",
       "start": {"position": [0, 0, 6.0], "yaw": 0},
       "bounds": {"min": [-29.4, 0, -9.4], "max": [29.4, 0, 9.4]},
@@ -626,7 +631,8 @@
       "exit": {"position": [0, 0, 8.6], "yaw": 180},
       "sky": "#1b1e29",
       "lightmap": false,
-      "stats": {"triangles": 42410, "vertices": 59988, "textures": 2}
+      "stats": {"triangles": 42410, "vertices": 59988, "textures": 2},
+      "ambient": {"src": "ambient.ogg", "gain": 0.08}
     },
     "town-square": {
       "name": "room_town_square",
@@ -635,7 +641,7 @@
       "preview": "rooms/town-square/preview.jpg",
       "bytes": 1701468,
       "licence": "CC0-1.0",
-      "credit": "Fantasy Town Kit by Kenney (www.kenney.nl), CC0 1.0 (credit optional). Assembled into a room for VR room.",
+      "credit": "Fantasy Town Kit by Kenney (www.kenney.nl), CC0 1.0 (credit optional). Assembled into a room for VR room; sound: Down-town Calm 140124_01 by klankbeeld, sound from https://freesound.org/people/klankbeeld/ , CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), trimmed to a mono loop",
       "source": "https://kenney.nl/assets/fantasy-town-kit",
       "start": {"position": [0, 0, 9], "yaw": 0},
       "bounds": {"min": [-11.6, 0, -11.6], "max": [11.6, 0, 10.4]},
@@ -656,7 +662,8 @@
       "exit": {"position": [0, 0, 10.3], "yaw": 180},
       "sky": "#9cc9ef",
       "lightmap": false,
-      "stats": {"triangles": 27224, "vertices": 42804, "textures": 1}
+      "stats": {"triangles": 27224, "vertices": 42804, "textures": 1},
+      "ambient": {"src": "ambient.ogg", "gain": 0.08}
     },
     "workshop": {
       "name": "room_workshop",

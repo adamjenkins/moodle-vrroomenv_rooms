@@ -19,6 +19,10 @@ All notable changes to this plugin are documented here. The format follows
   `stairs`, node `stage-steps`; the yellow bumper cut back where they meet the stage, its ends rounded off), a walk
   floor from the stage down the steps along the front row (bounds down to the audience floor), and the front row's 19
   chairs as seats facing the stage.
+- Background sound (manifest key `ambient`, `ambient.ogg` in the room's folder, gain 0.08) in `forest-camp`, `lake`,
+  `cave`, `town-square`, `space-station`, `space-hallway` and `mini-market`: freely licensed recordings (CC0; the town
+  square's CC BY 4.0, "Down-town Calm 140124_01" by klankbeeld), mono loops, quiet under speech. Credits in each room's
+  credit line, README and `thirdpartylibs.xml`.
 - `tests/manifest_test.php`: no sampler shrinks with NEAREST, NEAREST_MIPMAP_NEAREST or LINEAR_MIPMAP_NEAREST; every
   room with a screen has a lectern whose screen, buttons and monitor exist.
 

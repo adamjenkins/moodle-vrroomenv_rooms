@@ -27,7 +27,7 @@
   <library>
     <location>rooms/cave</location>
     <name>Cave (WebXR Samples)</name>
-    <description>3D room "Cave" (cave) for VR room. Credit: "Cave" scene by Brandon Jones; "Mushroom" and "Bat" by Poly by Google; "Crystal Cluster" by Lee Mason; "Tree-2" by Trackball; CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), from github.com/immersive-web/webxr-samples. Changed: floor levelled, cave widened. Walk mesh, boundary, lanterns, signs and setting added.</description>
+    <description>3D room "Cave" (cave) for VR room. Credit: "Cave" scene by Brandon Jones; "Mushroom" and "Bat" by Poly by Google; "Crystal Cluster" by Lee Mason; "Tree-2" by Trackball; CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), from github.com/immersive-web/webxr-samples. Changed: floor levelled, cave widened. Walk mesh, boundary, lanterns, signs and setting added; sound: "Loopable Dungeon Ambience" by JaggedStone (CC0, opengameart.org/content/loopable-dungeon-ambience)</description>
     <version>main branch, downloaded 2026-10-08 (commit not recorded); cave.gltf sha256 33ce4a94a9cf93b3</version>
     <license>CC-BY</license>
     <licenseversion>3.0</licenseversion>
@@ -54,7 +54,7 @@
   <library>
     <location>rooms/forest-camp</location>
     <name>Low Poly Forest Scene</name>
-    <description>3D room "Forest camp" (forest-camp) for VR room. Credit: Low Poly Forest Scene by nurbix_studioz [CC-BY] (https://creativecommons.org/licenses/by/3.0/) via Poly Pizza (https://poly.pizza/m/2ZRBoN2Fyb). Changed: scaled x3, trees copied along the edges.</description>
+    <description>3D room "Forest camp" (forest-camp) for VR room. Credit: Low Poly Forest Scene by nurbix_studioz [CC-BY] (https://creativecommons.org/licenses/by/3.0/) via Poly Pizza (https://poly.pizza/m/2ZRBoN2Fyb). Changed: scaled x3, trees copied along the edges; sound: "Forest Ambience" by TinyWorlds (CC0, opengameart.org/content/forest-ambience)</description>
     <version>Poly Pizza model 2ZRBoN2Fyb, downloaded 2026-10-08; sha256 5505fd3eba8cdb28</version>
     <license>CC-BY</license>
     <licenseversion>3.0</licenseversion>
@@ -90,7 +90,7 @@
   <library>
     <location>rooms/lake</location>
     <name>Surrounded Lake</name>
-    <description>3D room "Mountain lake" (lake) for VR room. Credit: "Surrounded Lake" by Hubs Team (Mozilla Hubs), from github.com/Hubs-Foundation/hubs-blender-files, CC0 1.0; navmesh, collision mesh and spawn points removed, textures recompressed</description>
+    <description>3D room "Mountain lake" (lake) for VR room. Credit: "Surrounded Lake" by Hubs Team (Mozilla Hubs), from github.com/Hubs-Foundation/hubs-blender-files, CC0 1.0; navmesh, collision mesh and spawn points removed, textures recompressed; sound: "Sea and river wave sounds" by RandomMind (CC0, opengameart.org/node/92680), trimmed to a loop</description>
     <version>Hubs scene UNzm1IH (Mozilla Spoke 1.0.0.20200110004939 export)</version>
     <license>CC0</license>
     <licenseversion>1.0</licenseversion>
@@ -138,7 +138,7 @@
   <library>
     <location>rooms/mini-market</location>
     <name>Mini Market 1.0 (assembled into a shop)</name>
-    <description>3D room "Mini market" (mini-market) for VR room. Credit: Mini Market by Kenney (www.kenney.nl), with Fleur Keijsers and Guus Vermeulen, CC0 1.0 (credit optional). Assembled into a room for VR room.</description>
+    <description>3D room "Mini market" (mini-market) for VR room. Credit: Mini Market by Kenney (www.kenney.nl), with Fleur Keijsers and Guus Vermeulen, CC0 1.0 (credit optional). Assembled into a room for VR room; sound: "The Shop" free samples (drinks fridge) by LEGIT Audio (CC0, opengameart.org/node/119234), trimmed to a loop</description>
     <version>1.0 (2024-10-25)</version>
     <license>CC0</license>
     <licenseversion>1.0</licenseversion>
@@ -198,7 +198,7 @@
   <library>
     <location>rooms/space-hallway</location>
     <name>Space Ship Hallway</name>
-    <description>3D room "Spaceship corridor" (space-hallway) for VR room. Credit: "Space Ship Hallway" by yeeyeeman (sketchfab.com/3d-models/space-ship-hallway-e97dce00ae5549a8a3795e06bc2cfc96), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), via the three.js examples (github.com/mrdoob/three.js, examples/models/gltf/space_ship_hallway.glb); scaled and centred</description>
+    <description>3D room "Spaceship corridor" (space-hallway) for VR room. Credit: "Space Ship Hallway" by yeeyeeman (sketchfab.com/3d-models/space-ship-hallway-e97dce00ae5549a8a3795e06bc2cfc96), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), via the three.js examples (github.com/mrdoob/three.js, examples/models/gltf/space_ship_hallway.glb); scaled and centred; sound: "Rocket Engine" by theMinesAreShakin (CC0, opengameart.org/content/rocket-engine), filtered to a low hum</description>
     <version>three.js commit 167c022af428 (examples/models/gltf/space_ship_hallway.glb, sha256 051c58dea019); Sketchfab model e97dce00ae5549a8a3795e06bc2cfc96 (published 2019-10-02)</version>
     <license>CC-BY</license>
     <licenseversion>4.0</licenseversion>
@@ -210,7 +210,7 @@
   <library>
     <location>rooms/space-station</location>
     <name>Modular Space Kit and Space Station Kit</name>
-    <description>3D room "Space station" (space-station) for VR room. Credit: Modular Space Kit and Space Station Kit by Kenney (www.kenney.nl), CC0 1.0 (credit optional). Assembled into a station.</description>
+    <description>3D room "Space station" (space-station) for VR room. Credit: Modular Space Kit and Space Station Kit by Kenney (www.kenney.nl), CC0 1.0 (credit optional). Assembled into a station; sound: "Rocket Engine" by theMinesAreShakin (CC0, opengameart.org/content/rocket-engine), filtered to a low hum</description>
     <version>Modular Space Kit 1.0 (15-02-2026), Space Station Kit 1.0 (10-04-2024); room-large.glb sha256 fc418d3747a037f8</version>
     <license>CC0</license>
     <licenseversion>1.0</licenseversion>
@@ -222,7 +222,7 @@
   <library>
     <location>rooms/town-square</location>
     <name>Fantasy Town Kit 2.0 (assembled into a town square)</name>
-    <description>3D room "Town square" (town-square) for VR room. Credit: Fantasy Town Kit by Kenney (www.kenney.nl), CC0 1.0 (credit optional). Assembled into a room for VR room.</description>
+    <description>3D room "Town square" (town-square) for VR room. Credit: Fantasy Town Kit by Kenney (www.kenney.nl), CC0 1.0 (credit optional). Assembled into a room for VR room; sound: Down-town Calm 140124_01 by klankbeeld, sound from https://freesound.org/people/klankbeeld/ , CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), trimmed to a mono loop</description>
     <version>2.0 (2025-08-03)</version>
     <license>CC0</license>
     <licenseversion>1.0</licenseversion>
@@ -241,6 +241,90 @@
     <repository>https://poly.pizza/m/bMMbKP7AsZM</repository>
     <copyrights>
       <copyright>Nick Slough</copyright>
+    </copyrights>
+  </library>
+  <library>
+    <location>rooms/forest-camp/ambient.ogg</location>
+    <name>Forest Ambience</name>
+    <description>Ambient sound loop of the room "forest-camp" for VR room. Credit: "Forest Ambience" by TinyWorlds (CC0, opengameart.org/content/forest-ambience)</description>
+    <version>2026-12-05</version>
+    <license>CC0</license>
+    <licenseversion>1.0</licenseversion>
+    <repository>https://opengameart.org/content/forest-ambience</repository>
+    <copyrights>
+      <copyright>TinyWorlds</copyright>
+    </copyrights>
+  </library>
+  <library>
+    <location>rooms/lake/ambient.ogg</location>
+    <name>Sea and river wave sounds</name>
+    <description>Ambient sound loop of the room "lake" for VR room. Credit: "Sea and river wave sounds" by RandomMind (CC0, opengameart.org/node/92680), trimmed to a loop</description>
+    <version>2026-12-05</version>
+    <license>CC0</license>
+    <licenseversion>1.0</licenseversion>
+    <repository>https://opengameart.org/node/92680</repository>
+    <copyrights>
+      <copyright>RandomMind</copyright>
+    </copyrights>
+  </library>
+  <library>
+    <location>rooms/cave/ambient.ogg</location>
+    <name>Loopable Dungeon Ambience</name>
+    <description>Ambient sound loop of the room "cave" for VR room. Credit: "Loopable Dungeon Ambience" by JaggedStone (CC0, opengameart.org/content/loopable-dungeon-ambience)</description>
+    <version>2026-12-05</version>
+    <license>CC0</license>
+    <licenseversion>1.0</licenseversion>
+    <repository>https://opengameart.org/content/loopable-dungeon-ambience</repository>
+    <copyrights>
+      <copyright>JaggedStone</copyright>
+    </copyrights>
+  </library>
+  <library>
+    <location>rooms/town-square/ambient.ogg</location>
+    <name>Down-town Calm 140124_01</name>
+    <description>Ambient sound loop of the room "town-square" for VR room. Credit: Down-town Calm 140124_01 by klankbeeld, sound from https://freesound.org/people/klankbeeld/ , CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), trimmed to a mono loop</description>
+    <version>2026-12-05</version>
+    <license>CC-BY</license>
+    <licenseversion>4.0</licenseversion>
+    <repository>https://freesound.org/s/216734/</repository>
+    <copyrights>
+      <copyright>klankbeeld</copyright>
+    </copyrights>
+  </library>
+  <library>
+    <location>rooms/space-station/ambient.ogg</location>
+    <name>Rocket Engine</name>
+    <description>Ambient sound loop of the room "space-station" for VR room. Credit: "Rocket Engine" by theMinesAreShakin (CC0, opengameart.org/content/rocket-engine), filtered to a low hum</description>
+    <version>2026-12-05</version>
+    <license>CC0</license>
+    <licenseversion>1.0</licenseversion>
+    <repository>https://opengameart.org/content/rocket-engine</repository>
+    <copyrights>
+      <copyright>theMinesAreShakin</copyright>
+    </copyrights>
+  </library>
+  <library>
+    <location>rooms/space-hallway/ambient.ogg</location>
+    <name>Rocket Engine</name>
+    <description>Ambient sound loop of the room "space-hallway" for VR room. Credit: "Rocket Engine" by theMinesAreShakin (CC0, opengameart.org/content/rocket-engine), filtered to a low hum</description>
+    <version>2026-12-05</version>
+    <license>CC0</license>
+    <licenseversion>1.0</licenseversion>
+    <repository>https://opengameart.org/content/rocket-engine</repository>
+    <copyrights>
+      <copyright>theMinesAreShakin</copyright>
+    </copyrights>
+  </library>
+  <library>
+    <location>rooms/mini-market/ambient.ogg</location>
+    <name>The Shop (free samples): drinks fridge</name>
+    <description>Ambient sound loop of the room "mini-market" for VR room. Credit: "The Shop" free samples (drinks fridge) by LEGIT Audio (CC0, opengameart.org/node/119234), trimmed to a loop</description>
+    <version>2026-12-05</version>
+    <license>CC0</license>
+    <licenseversion>1.0</licenseversion>
+    <repository>https://opengameart.org/node/119234</repository>
+    <copyrights>
+      <copyright>LEGIT Audio</copyright>
     </copyrights>
   </library>
 </libraries>
