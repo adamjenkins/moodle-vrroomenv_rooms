@@ -140,8 +140,11 @@ final class composer_props_test extends \advanced_testcase {
             $id = $prop['id'];
             $file = $prop['file'] ?? null;
             $this->assertIsString($file, "Prop {$id}: no file.");
-            $this->assertMatchesRegularExpression('~^composer/props/[a-z0-9][a-z0-9_-]*\.glb$~', $file,
-                "Prop {$id}: the file is not a .glb under composer/props/.");
+            $this->assertMatchesRegularExpression(
+                '~^composer/props/[a-z0-9][a-z0-9_-]*\.glb$~',
+                $file,
+                "Prop {$id}: the file is not a .glb under composer/props/."
+            );
             $path = $dir . '/' . $file;
             $this->assertFileExists($path, "Prop {$id}: {$file} is missing.");
             $bytes = filesize($path);
@@ -173,8 +176,10 @@ final class composer_props_test extends \advanced_testcase {
         $strings = get_string_manager();
         foreach ($this->document()['props'] as $prop) {
             $key = 'prop_' . $prop['id'];
-            $this->assertTrue($strings->string_exists($key, 'vrroomenv_rooms'),
-                "The string {$key} is missing from lang/en/vrroomenv_rooms.php.");
+            $this->assertTrue(
+                $strings->string_exists($key, 'vrroomenv_rooms'),
+                "The string {$key} is missing from lang/en/vrroomenv_rooms.php."
+            );
         }
     }
 }
