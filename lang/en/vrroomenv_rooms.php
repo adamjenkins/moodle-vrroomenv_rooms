@@ -17,7 +17,8 @@
 /**
  * English strings for the Bundled rooms pack of VR room.
  *
- * The room names (room_<id>) are added by the room-pack build; keep the file sorted.
+ * The room names (room_<id>) are added by the room-pack build and the composer props' names (prop_<id>) by
+ * build_props.py; keep the file sorted.
  *
  * @package    vrroomenv_rooms
  * @category   string
@@ -32,6 +33,25 @@ $string['level_museum_entrance_ground'] = 'Ground floor';
 $string['level_museum_entrance_landings'] = 'Stair landings';
 $string['pluginname'] = 'Bundled rooms';
 $string['privacy:metadata'] = 'The Bundled rooms pack holds 3D rooms and their credits only. It stores no personal data.';
+$string['prop_armchair'] = 'Armchair';
+$string['prop_bench'] = 'Bench';
+$string['prop_bookcase'] = 'Bookcase';
+$string['prop_cabinet'] = 'Cabinet';
+$string['prop_chairfabric'] = 'Upholstered chair';
+$string['prop_chairwood'] = 'Wooden chair';
+$string['prop_counter'] = 'Counter';
+$string['prop_desk'] = 'Desk';
+$string['prop_floorlamp'] = 'Floor lamp';
+$string['prop_noticeboard'] = 'Notice board';
+$string['prop_plantlarge'] = 'Large plant';
+$string['prop_plantsmall'] = 'Small plant';
+$string['prop_rug'] = 'Rug';
+$string['prop_shelf'] = 'Low shelf';
+$string['prop_sofa'] = 'Sofa';
+$string['prop_stool'] = 'Bar stool';
+$string['prop_tableround'] = 'Round table';
+$string['prop_tablesquare'] = 'Square table';
+$string['prop_whiteboard'] = 'Whiteboard';
 $string['room_art_gallery'] = 'Art gallery';
 $string['room_atrium'] = 'Atrium house';
 $string['room_cave'] = 'Cave';

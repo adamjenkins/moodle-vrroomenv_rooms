@@ -1,0 +1,357 @@
+{
+ "schema": "vrroom-props/1",
+ "props": [
+  {
+   "id": "chairwood",
+   "file": "composer/props/chairwood.glb",
+   "category": "seating",
+   "size": [
+    0.44,
+    0.88,
+    0.44
+   ],
+   "obstacle": true,
+   "seats": [
+    {
+     "position": [
+      0.0,
+      0.47,
+      0.01
+     ],
+     "yaw": 0.0
+    }
+   ],
+   "triangles": 96,
+   "bytes": 75028
+  },
+  {
+   "id": "chairfabric",
+   "file": "composer/props/chairfabric.glb",
+   "category": "seating",
+   "size": [
+    0.44,
+    0.88,
+    0.44
+   ],
+   "obstacle": true,
+   "seats": [
+    {
+     "position": [
+      0.0,
+      0.47,
+      0.01
+     ],
+     "yaw": 0.0
+    }
+   ],
+   "triangles": 96,
+   "bytes": 110448
+  },
+  {
+   "id": "stool",
+   "file": "composer/props/stool.glb",
+   "category": "seating",
+   "size": [
+    0.4,
+    0.75,
+    0.4
+   ],
+   "obstacle": true,
+   "seats": [
+    {
+     "position": [
+      0.0,
+      0.75,
+      0.0
+     ],
+     "yaw": 0.0
+    }
+   ],
+   "triangles": 192,
+   "bytes": 42720
+  },
+  {
+   "id": "armchair",
+   "file": "composer/props/armchair.glb",
+   "category": "seating",
+   "size": [
+    0.86,
+    0.92,
+    0.84
+   ],
+   "obstacle": true,
+   "seats": [
+    {
+     "position": [
+      0.0,
+      0.5,
+      0.08
+     ],
+     "yaw": 0.0
+    }
+   ],
+   "triangles": 108,
+   "bytes": 43396
+  },
+  {
+   "id": "sofa",
+   "file": "composer/props/sofa.glb",
+   "category": "seating",
+   "size": [
+    2.2,
+    0.82,
+    0.92
+   ],
+   "obstacle": true,
+   "seats": [
+    {
+     "position": [
+      -0.613,
+      0.44,
+      0.12
+     ],
+     "yaw": 0.0
+    },
+    {
+     "position": [
+      0.0,
+      0.44,
+      0.12
+     ],
+     "yaw": 0.0
+    },
+    {
+     "position": [
+      0.613,
+      0.44,
+      0.12
+     ],
+     "yaw": 0.0
+    }
+   ],
+   "triangles": 144,
+   "bytes": 45240
+  },
+  {
+   "id": "bench",
+   "file": "composer/props/bench.glb",
+   "category": "seating",
+   "size": [
+    1.8,
+    0.46,
+    0.44
+   ],
+   "obstacle": true,
+   "seats": [
+    {
+     "position": [
+      -0.6,
+      0.46,
+      0.0
+     ],
+     "yaw": 0.0
+    },
+    {
+     "position": [
+      0.0,
+      0.46,
+      0.0
+     ],
+     "yaw": 0.0
+    },
+    {
+     "position": [
+      0.6,
+      0.46,
+      0.0
+     ],
+     "yaw": 0.0
+    }
+   ],
+   "triangles": 32,
+   "bytes": 70436
+  },
+  {
+   "id": "tableround",
+   "file": "composer/props/tableround.glb",
+   "category": "tables",
+   "size": [
+    0.9,
+    0.75,
+    0.9
+   ],
+   "obstacle": true,
+   "seats": [],
+   "triangles": 120,
+   "bytes": 77908
+  },
+  {
+   "id": "tablesquare",
+   "file": "composer/props/tablesquare.glb",
+   "category": "tables",
+   "size": [
+    0.8,
+    0.75,
+    0.8
+   ],
+   "obstacle": true,
+   "seats": [],
+   "triangles": 60,
+   "bytes": 72472
+  },
+  {
+   "id": "desk",
+   "file": "composer/props/desk.glb",
+   "category": "tables",
+   "size": [
+    1.4,
+    0.76,
+    0.715
+   ],
+   "obstacle": true,
+   "seats": [],
+   "triangles": 244,
+   "bytes": 88904
+  },
+  {
+   "id": "counter",
+   "file": "composer/props/counter.glb",
+   "category": "tables",
+   "size": [
+    1.86,
+    1.05,
+    0.74
+   ],
+   "obstacle": true,
+   "seats": [],
+   "triangles": 100,
+   "bytes": 79100
+  },
+  {
+   "id": "bookcase",
+   "file": "composer/props/bookcase.glb",
+   "category": "storage",
+   "size": [
+    0.9,
+    1.9,
+    0.32
+   ],
+   "obstacle": true,
+   "seats": [],
+   "triangles": 1020,
+   "bytes": 97532
+  },
+  {
+   "id": "cabinet",
+   "file": "composer/props/cabinet.glb",
+   "category": "storage",
+   "size": [
+    0.8,
+    0.9,
+    0.49
+   ],
+   "obstacle": true,
+   "seats": [],
+   "triangles": 116,
+   "bytes": 80248
+  },
+  {
+   "id": "shelf",
+   "file": "composer/props/shelf.glb",
+   "category": "storage",
+   "size": [
+    1.0,
+    1.2,
+    0.35
+   ],
+   "obstacle": true,
+   "seats": [],
+   "triangles": 380,
+   "bytes": 61228
+  },
+  {
+   "id": "plantlarge",
+   "file": "composer/props/plantlarge.glb",
+   "category": "plants",
+   "size": [
+    0.722,
+    1.114,
+    0.607
+   ],
+   "obstacle": true,
+   "seats": [],
+   "triangles": 212,
+   "bytes": 9872
+  },
+  {
+   "id": "plantsmall",
+   "file": "composer/props/plantsmall.glb",
+   "category": "plants",
+   "size": [
+    0.398,
+    0.737,
+    0.401
+   ],
+   "obstacle": true,
+   "seats": [],
+   "triangles": 212,
+   "bytes": 9876
+  },
+  {
+   "id": "floorlamp",
+   "file": "composer/props/floorlamp.glb",
+   "category": "lighting",
+   "size": [
+    0.429,
+    1.65,
+    0.44
+   ],
+   "obstacle": true,
+   "seats": [],
+   "triangles": 118,
+   "bytes": 8368
+  },
+  {
+   "id": "rug",
+   "file": "composer/props/rug.glb",
+   "category": "decor",
+   "size": [
+    2.0,
+    0.012,
+    1.4
+   ],
+   "obstacle": false,
+   "seats": [],
+   "triangles": 10,
+   "bytes": 47364
+  },
+  {
+   "id": "noticeboard",
+   "file": "composer/props/noticeboard.glb",
+   "category": "decor",
+   "size": [
+    1.42,
+    1.74,
+    0.62
+   ],
+   "obstacle": true,
+   "seats": [],
+   "triangles": 268,
+   "bytes": 88616
+  },
+  {
+   "id": "whiteboard",
+   "file": "composer/props/whiteboard.glb",
+   "category": "equipment",
+   "size": [
+    1.64,
+    1.83,
+    0.62
+   ],
+   "obstacle": true,
+   "seats": [],
+   "triangles": 218,
+   "bytes": 50416
+  }
+ ]
+}
