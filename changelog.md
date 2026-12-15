@@ -5,6 +5,23 @@ All notable changes to this plugin are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.4] - 2026-12-15
+
+### Added
+
+- Composer props (`composer/props.json`, schema `vrroom-props/1`, models in `composer/props/`): 19 of the room kit's
+  props for VR room's room composer: `chairwood`, `chairfabric`, `stool`, `armchair`, `sofa`, `bench`, `tableround`,
+  `tablesquare`, `desk`, `counter`, `bookcase`, `cabinet`, `shelf`, `plantlarge`, `plantsmall`, `floorlamp`, `rug`,
+  `noticeboard`, `whiteboard`; each with its palette group, size, whether it blocks walking, and seat points on the
+  seating props. Prop names as `prop_<id>` strings. A test (`tests/composer_props_test.php`) checks the document, the
+  files and the strings.
+
+### Changed
+
+- Seat approaches (manifest key `seats`, `approach`) in `classroom`, `forest-camp` and `library`: in front of the seat
+  or beside it; behind only where nothing else is free (the `library` reading table's four end chairs). The forest
+  camp's `log_1` approach is now `[10.7, 0, 3.0]`.
+
 ## [0.2.3] - 2026-12-06
 
 ### Added

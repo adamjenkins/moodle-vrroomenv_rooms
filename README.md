@@ -35,6 +35,10 @@ instead, and teachers see a notice asking for the pack or another room.
   fiction). The number of stations a room can hold is its number of station places; the picture
   under the room list shows it before you save.
 - **Room editor**: the environment list of the room editor offers the same rooms.
+- **Room composer** (VR room 0.2.8 or later): the composer's palette offers this pack's 19 props
+  (chairs, a stool, an armchair, a sofa, a bench, tables, a desk, a counter, a bookcase, a cabinet, a
+  shelf, plants, a floor lamp, a rug, a notice board and a whiteboard); a chair, stool, armchair, sofa
+  or bench can be made a seat. An older VR room does not read them.
 - **Credits**: the activity page lists the credit of every room the activity uses, as the room's
   licence requires.
 
@@ -45,7 +49,9 @@ instead, and teachers see a notice asking for the pack or another room.
 | `environments.json` | The manifest (schema `vrroom-envpack/1`): for each room its name string, category, files, size, licence, credit line, source, starting point, walking bounds, station places, for small rooms the station area size (`zonesize`) and `small`, optional exit, sky colour and lights. |
 | `rooms/<id>/room.glb` | The room (glTF binary, at most 5 MB and 150,000 triangles, textures WebP). |
 | `rooms/<id>/preview.jpg` | A 640 × 360 view from the starting point. |
-| `lang/en/vrroomenv_rooms.php` | Room names. |
+| `composer/props.json` | The room composer's props (schema `vrroom-props/1`): for each its file, palette group, size, whether it blocks walking, and its seat points. |
+| `composer/props/<id>.glb` | A prop's model (glTF binary). |
+| `lang/en/vrroomenv_rooms.php` | Room names and prop names. |
 | `LICENSES/` | Licence texts of the rooms' licences. |
 | `thirdpartylibs.xml` | One entry per room, for Moodle's third-party library report. |
 
@@ -71,6 +77,7 @@ in steps of at most 0.35 m), so it is a derived file under the same licence and 
 ## Licence
 
 - **Code** (`version.php`, `lang/`, `classes/`, `tests/`): GNU GPL v3 or later; see `LICENSE`.
+- **Composer props** (`composer/`): made by VR room's own room kit (original work), GNU GPL v3 or later.
 - **Rooms** (`rooms/<id>/`): each room is under its own licence, listed in the credit table below,
   in `environments.json` and in `thirdpartylibs.xml`. Full texts are in `LICENSES/`:
 
